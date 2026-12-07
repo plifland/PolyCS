@@ -1,0 +1,9 @@
+submit50:
+  files: &submit50_files
+    - !exclude "*"
+    - !require GiftListItem.java
+    - !require GiftList.java
+    - !include GiftListTester.java
+
+check50:
+  files: *submit50_files
