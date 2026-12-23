@@ -4,6 +4,7 @@ import check50
 def exists():
     """ArrayCruncher.java exists."""
     check50.exists("ArrayCruncher.java")
+    check50.include("ArrayCruncherTester.java")
 
 @check50.check(exists)
 def compiles():
