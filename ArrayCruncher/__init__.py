@@ -13,6 +13,6 @@ def compiles():
 
 @check50.check(compiles)
 def test2():
-    """getMean({-2, 5, 5, 3, 2, 2}) is 3"""
-    check50.run("java ArrayCruncherTester").stdout("Calling getMean() on normal...PASSED").exit()
+    """getMean() on [-2, 5, 5, 3, 2, 2] is 3"""
+    check50.run("java ArrayCruncherTester").stdout("Calling getMean\(\) on normal\.\.\.PASSED").exit()
 
