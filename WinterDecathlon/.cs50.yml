@@ -1,0 +1,16 @@
+submit50:
+  files: &submit50_files
+    - !exclude "*"
+    - !require Ball.java
+    - !require CashRegister.java
+    - !require Coin.java
+    - !require NumberArray.java
+    - !require NumberArrayList.java
+    - !require NumberCounter.java
+    - !require Person.java
+    - !require SleepStudy.java
+    - !require Triangle.java
+    - !require WString.java
+
+check50:
+  files: *submit50_files
